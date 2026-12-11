@@ -24,7 +24,6 @@
 - 建立專案與首頁。
 - 建立 `feature/skills-section` 分支修改技能區塊
 - 使用 Pull Request 合併至 `main`
-- 使用 `git revert` 撤銷指定提交，保留版本紀錄
 
 ## A/B 測試紀錄
 
@@ -41,3 +40,7 @@
 **最終選擇：B 版本**
 
 B 版本語氣較親切自然，因此選擇 B 版本作為正式設計
+
+## Git Revert 使用說明
+這次作業中使用 `git revert` 回復了 `8e6eb49`（update skills section）這筆 commit，原因是修改技能展示區塊後，發現需要撤銷該次修改，因此使用 `git revert` 還原變更。
+透過這次操作，我學會在保留 Git 提交歷史的情況下，安全地回復先前的修改
